@@ -8,7 +8,10 @@ We need to develop a system which consist with dynamic mobile and web dashboard 
 * Lack of confident in programming skills(Nothing impossible proportional to your practice)
 
 ## What is the technological gap 
-* 
+* Modern Javascript
+* ES2016+
+* JSX
+* React Components 
 
 ## How to fill the gap 
 * https://gist.github.com/jevakallio/2112301e111f26896ffa21326a04ba00
